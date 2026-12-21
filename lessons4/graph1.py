@@ -115,9 +115,42 @@
 
 # //////////////////////////////////
 
-from pathlib import Path
+# from pathlib import Path
 
-directory = Path("./Med")
+# directory = Path("./Med")
 
-for path in directory.iterdir():
-    print(path)
+# for path in directory.iterdir():
+#     print(path)
+
+
+# ///////////////Робота з модулями та створення віртуального оточення. Імпорт пакетів та модулів /////////////
+
+# import math
+
+# sin_pi = math.sin(math.pi)
+# print(sin_pi)
+
+# from math import sin, pi
+
+# sin_pi = sin(pi)
+# print(sin_pi)
+# /////////////////////////////////////////
+
+# from mymodule import say_hello
+
+# print(say_hello("World"))
+
+# /////змінити назву функції//////////
+
+# from mymodule import say_hello as greeting
+
+# print(greeting("World"))
+
+# //////////////////////////////////////
+
+from mypractice import say_hello as greeting
+
+print(greeting("World"))
+
+
+
