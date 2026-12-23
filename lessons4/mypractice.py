@@ -20,12 +20,18 @@
 
     # ////////
 
-def say_hello(name):
-    return(f'Hello {name}')
+# def say_hello(name):
+#     return(f'Hello {name}')
 
-def main():
-    print("You imported hello.py")
-    say_hello('user')
+# def main():
+#     print("You imported hello.py")
+#     say_hello('user')
 
-if __name__ == '__main__':
-    main()
+# if __name__ == '__main__':
+#     main()
+
+# //////////////////////////
+import sys
+
+for arg in sys.argv:
+    print(arg)

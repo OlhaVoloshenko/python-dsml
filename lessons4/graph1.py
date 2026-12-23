@@ -148,9 +148,25 @@
 
 # //////////////////////////////////////
 
-from mypractice import say_hello as greeting
+# from mypractice import say_hello as greeting
 
-print(greeting("World"))
+# print(greeting("World"))
 
+# ///////////////////////////////////
+# ///////////SYS///////////////////
 
+# import sys
+# import os
+
+# # print(sys.modules["os"])
+
+# # print(sys.modules.keys())
+
+# print(sys.builtin_module_names)
+
+# print(sys.path)
+# import json
+
+# print(sys.modules["json"])
+# ///////////////////////////////////
 
